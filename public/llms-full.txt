@@ -48,7 +48,7 @@ The audit is the Be Found half of Calibre's offering: making a brand legible and
 - Get Found, the offerings: https://getfound.calibrestudio.co/
 - Calibre Studio: https://www.calibrestudio.co/
 - AI services (Intelligence): https://www.calibrestudio.co/intelligence
-- Book a call: https://calendly.com/calibrestudio
+- Book a call: https://www.calibrestudio.co/book
 
 ## About Calibre Studio
 A creative and AI studio between the Gold Coast and Paris. Calibre designs brand, content, and AI systems, and runs AI-visibility work from audit to rollout.
