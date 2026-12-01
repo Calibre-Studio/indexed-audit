@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import LogoScroller from "./components/LogoScroller";
 
-const CALENDLY = process.env.NEXT_PUBLIC_CALENDLY_URL || "https://calendly.com/calibrestudio";
+const CALENDLY = "https://www.calibrestudio.co/book"; // all Book a call buttons go to the HighLevel booking page (Dec 2026)
 const SITE = "https://www.calibrestudio.co";
 const LOGO = "https://framerusercontent.com/images/DNz730VdRk76gPUHXillIWOOI.png";
 const REEL = "https://cdn.calibrestudio.co/Motion/calibrestudio_directed_hero.mp4";
