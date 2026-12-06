@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import LogoScroller from "./components/LogoScroller";
 
-const CALENDLY = "https://www.calibrestudio.co/book"; // all Book a call buttons go to the HighLevel booking page (Dec 2026)
+const BOOK_URL = "https://www.calibrestudio.co/book";
 const SITE = "https://www.calibrestudio.co";
 const LOGO = "https://framerusercontent.com/images/DNz730VdRk76gPUHXillIWOOI.png";
 const REEL = "https://cdn.calibrestudio.co/Motion/calibrestudio_directed_hero.mp4";
@@ -201,7 +201,7 @@ export default function Page() {
           <nav className="nav-links">
             <a className="nav-hide" href={`${SITE}/works`}>Work</a>
             <a className="nav-hide" href={`${SITE}/about`}>Studio</a>
-            <a className="nav-cta" href={CALENDLY}><span>Book a call</span><span className="arr" aria-hidden="true">→</span></a>
+            <a className="nav-cta" href={BOOK_URL}><span>Book a call</span><span className="arr" aria-hidden="true">→</span></a>
           </nav>
         </div>
       </header>
@@ -293,7 +293,7 @@ export default function Page() {
               </div>
               <div className="footer-actions">
                 <button type="button" className="footer-totop" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>Back to top <span aria-hidden="true">↑</span></button>
-                <a className="btn-link footer-book" href={CALENDLY} target="_blank" rel="noopener noreferrer"><span>Book a call</span></a>
+                <a className="btn-link footer-book" href={BOOK_URL} target="_blank" rel="noopener noreferrer"><span>Book a call</span></a>
               </div>
             </div>
           </div>
@@ -383,7 +383,7 @@ function Report({ report, shownScore, barsReady }) {
         <p>We fix what this audit found, then make the brand worth remembering: Authority, Trust, and where you stand across every AI engine.</p>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "14px 26px", alignItems: "center" }}>
           <a className="btn-link" href="https://getfound.calibrestudio.co"><span>See how we get you found</span><span className="arr" aria-hidden="true">→</span></a>
-          <a className="btn-link" href={CALENDLY}><span>Book a call</span><span className="arr" aria-hidden="true">→</span></a>
+          <a className="btn-link" href={BOOK_URL}><span>Book a call</span><span className="arr" aria-hidden="true">→</span></a>
         </div>
       </div>
     </main>
