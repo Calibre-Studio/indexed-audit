@@ -23,7 +23,7 @@ const LAYERS = [
   { key: "trust", name: "Trust", q: "Will it recommend you?" },
 ];
 
-// All 30 client logos from calibrestudio.co/about, trimmed to zero padding and
+// All 29 client logos from calibrestudio.co/about, trimmed to zero padding and
 // self-hosted in /public/logos. Per-logo scales equalize each mark's visual mass
 // (measured rendered ink, not just height) so they read the same optical size:
 // wide wordmarks sit lower, compact/light marks sit higher.
