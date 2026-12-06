@@ -1,6 +1,6 @@
 # Calibre Studio — AI Visibility Audit (Vercel)
 
-A public, self-serve AI visibility audit for calibrestudio.co. A prospect enters their URL, the tool reads their site the way an AI engine does, scores it on **DCAT** (Discoverability, Clarity, Authority, Trust), returns evidence-tiered findings + a 90-day plan, captures the lead to GoHighLevel, and drives to your Calendly.
+A public, self-serve AI visibility audit for calibrestudio.co. A prospect enters their URL, the tool reads their site the way an AI engine does, scores it on **DCAT** (Discoverability, Clarity, Authority, Trust), returns evidence-tiered findings + a 90-day plan, captures the lead to GoHighLevel, and drives to https://www.calibrestudio.co/book.
 
 Built on the **Solid State AI SEO Kit** methodology. One paid API (Anthropic). No Ahrefs, no SEO subscription.
 
@@ -48,10 +48,8 @@ Without an `ANTHROPIC_API_KEY`, the audit still runs in a deterministic-only fal
 
 | Var | Required | Notes |
 |---|---|---|
-| `ANTHROPIC_API_KEY` | Yes | The only paid API. console.anthropic.com |
-| `ANTHROPIC_MODEL` | No | Defaults to `claude-haiku-4-5-20251001` — cheapest/fastest, plenty here |
+| `ANTHROPIC_API_KEY` | Yes | The only paid API. console.anthropic.com. The model is hardcoded to `claude-sonnet-4-6` in `app/api/audit/route.js`. |
 | `GHL_WEBHOOK_URL` | No | GHL Inbound Webhook trigger URL. Blank = leads logged server-side only |
-| `NEXT_PUBLIC_CALENDLY_URL` | No | Defaults to `https://calendly.com/calibrestudio` |
 
 ---
 
@@ -94,7 +92,7 @@ The tool sends: `name, firstName, email, website, source, overall_score, discove
 ## How it fits the funnel
 
 - This tool = the **AEO layer the GHL "Analyze My Business" report can't produce.** Use it as the AI-visibility front door.
-- Free audit (Discoverability + Clarity) → lead captured → **Book your visibility call** (Calendly).
+- Free audit (Discoverability + Clarity) → lead captured → **Book your visibility call** at https://www.calibrestudio.co/book.
 - On/after the call, run the **full AI SEO Kit** (all nine skills, Authority + multi-engine citation) = the paid **Indexed** deliverable.
 - Then **Directed** for the visuals once they're found.
 
@@ -114,6 +112,6 @@ All optional, all additive — the v1 above ships and converts without them.
 
 ## Cost
 
-- Anthropic Haiku per audit ≈ fractions of a cent (one short call).
+- One Anthropic call per audit, pinned to `claude-sonnet-4-6` in `app/api/audit/route.js`.
 - Vercel Hobby is free for this; Pro if you want the 300s function ceiling and more traffic.
 - GHL: already yours.
